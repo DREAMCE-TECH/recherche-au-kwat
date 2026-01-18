@@ -1,0 +1,19 @@
+
+{
+  "name": "Recherché au Kwat",
+  "short_name": "WANTED!",
+  "description": "Le jeu viral pour démasquer tes amis ! Crée une fiche de police hilarante en un clic.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1022/1022313.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "display": "standalone",
+  "theme_color": "#1a1a1a",
+  "background_color": "#1a1a1a",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

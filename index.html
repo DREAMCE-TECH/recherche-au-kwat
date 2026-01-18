@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WANTED ! - Recherché au Kwat</title>
+    
+    <!-- Meta tags pour le partage WhatsApp (OpenGraph) -->
+    <meta property="og:title" content="WANTED ! - Le jeu du Kwat">
+    <meta property="og:description" content="Démasque tes amis ! Crée une fiche de police hilarante et partage-la en statut WhatsApp.">
+    <meta property="og:image" content="https://cdn-icons-png.flaticon.com/512/1022/1022313.png">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet" crossorigin="anonymous">
+    
+    <style>
+        body {
+            font-family: 'Special Elite', cursive;
+            background-color: #1a1a1a;
+            color: #e5e5e5;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .wanted-header {
+            font-family: 'Anton', sans-serif;
+            letter-spacing: 0.1em;
+        }
+        .marker-font {
+            font-family: 'Permanent Marker', cursive;
+        }
+        .police-tape {
+            background: repeating-linear-gradient(
+                45deg,
+                #fcd116,
+                #fcd116 20px,
+                #000 20px,
+                #000 40px
+            );
+        }
+        .poster-texture {
+            background-color: #f3e5ab;
+            background-image: radial-gradient(#dcc994 0.5px, transparent 0.5px), radial-gradient(#dcc994 0.5px, #f3e5ab 0.5px);
+            background-size: 2px 2px;
+            background-position: 0 0, 1px 1px;
+            color: #1a1a1a;
+        }
+        .brice-stamp {
+            transform: rotate(-15deg);
+            border: 3px solid #ce1126;
+            color: #ce1126;
+            font-family: 'Permanent Marker', cursive;
+            padding: 4px 8px;
+            display: inline-block;
+            text-transform: uppercase;
+        }
+    </style>
+
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.37.0",
+    "html-to-image": "https://esm.sh/html-to-image@1.11.11",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
